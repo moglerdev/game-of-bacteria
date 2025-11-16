@@ -26,7 +26,7 @@ Tiny bacteria explore, learn, split, mutate, and evolve neural networks in real-
 
 ## 🖥️ Tested On
 
-**Your system specs:**
+**My system specs:**
 
 * Arch Linux (6.17.7-arch1-1), Wayland (GNOME 49)
 * ASRock B450M Pro4 R2.0
@@ -68,6 +68,7 @@ Choose:
 
 Extract LibTorch so your folder structure looks like:
 
+```
 project-root/
 ├─ libtorch/
 │  ├─ bin/
@@ -76,6 +77,7 @@ project-root/
 │  └─ share/
 ├─ src/
 └─ CMakeLists.txt
+```
 
 **Important:** The folder must be named exactly **libtorch** and placed at the project root.
 
@@ -87,15 +89,21 @@ Inside the project directory:
 
 ### 1️⃣ Create build folder
 
+```
 cmake -S . -B build
+```
 
 ### 2️⃣ Build
 
+```
 cmake --build build -j
+```
 
 ### 3️⃣ Run
 
+```
 ./build/game_of_life
+```
 
 ---
 
