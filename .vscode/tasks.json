@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build game_of_life",
+      "type": "shell",
+      "command": "cmake --build build -j --config Debug",
+      "group": "build",
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

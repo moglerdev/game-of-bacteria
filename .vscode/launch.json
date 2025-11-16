@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug game_of_life (Wayland GNOME)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/game_of_life",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "environment": [
+        { "name": "SDL_VIDEO_WAYLAND_WMDECORATION", "value": "server" }
+      ],
+      "externalConsole": false,
+      "preLaunchTask": "CMake: build"
+    }
+  ]
+}
